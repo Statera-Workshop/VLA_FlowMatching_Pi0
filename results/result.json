@@ -1,0 +1,17 @@
+{
+ "name": "vla4_pi0",
+ "group": "P4_VLA",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "stable, below the mean-action error",
+ "metric": "normalised action error (lower is better)",
+ "value": 0.2345,
+ "chance": 0.6674,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.058,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-28 13:30",
+ "notes": "pi0 (Black et al. 2024), LIBERO fine-tune, LeRobot port; weights lerobot/pi0_libero_finetuned; 200 frames of 8 LIBERO episodes, open loop; error per dimension [0.23, 0.2, 0.22, 0.33, 0.35, 0.22, 0.1]; camera names match; peak VRAM 9.1 GiB; seed 777"
+}
